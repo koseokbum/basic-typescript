@@ -1,43 +1,25 @@
-# Website
+# 기초 튼튼 TypeScript
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Python/R 사용자를 위한 TypeScript 기초 학습 자료. [Docusaurus](https://docusaurus.io/)로 만든 학습 사이트입니다.
 
-## Installation
+**사이트**: https://koseokbum.github.io/basic-typescript/
+
+## 구성
+
+- **1부 — 시작하기**: TypeScript란, 개발 환경, 첫 프로그램
+- **2부 — 타입 기초**: 기본 타입, 객체와 인터페이스, 함수 타입, 유니언과 내로잉
+- **3부 — 한 걸음 더**: 클래스, 제네릭, 유틸리티 타입, 모듈, tsconfig
+- **4부 — 다음 단계**: 비동기 프로그래밍, React를 향해, 읽을거리
+
+## 로컬 개발
 
 ```bash
 npm install
+npm start          # 개발 서버 (localhost:3000)
+npm run build      # 프로덕션 빌드
+npm run serve      # 빌드 결과 로컬 확인
 ```
 
-**Note**: feel free to use the package manager of your choice.
+## 배포
 
-## Local Development
-
-```bash
-npm run start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+`main` 브랜치에 push하면 GitHub Actions(`.github/workflows/deploy.yml`)가 자동으로 GitHub Pages에 배포합니다.
